@@ -1,2 +1,0 @@
-Apollonius Circles
-Secret Sharing
