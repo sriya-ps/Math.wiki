@@ -7,7 +7,7 @@ Apollonius's problem is to construct circles that are tangent to three given cir
 # Derivation
 
 ```math
-\begin{align*}
+\begin{flalign}
 &\text{Consider three circles with centers and radii -}\\
 &\hspace{1cm}(x_{1}, y_{1}), r_1 ; (x_2, y_2), r_2 \text{ and } (x_3, y_3), r_3\\\\
 &\text{Define the variables -}\\
@@ -36,5 +36,5 @@ Apollonius's problem is to construct circles that are tangent to three given cir
 &\hspace{1cm} x = e_1 - rf_1\\
 &\hspace{1cm} y = e_2 - rf_2\\
 &\hspace{1cm} ((x, y),r) \not\in \{((x_1, y_1),r_1),((x_2,y_2),r_2),((x_3,y_3),r_3)\}\\
-\end{align*}
+\end{flalign}
 ```
