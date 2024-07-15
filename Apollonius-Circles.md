@@ -17,11 +17,12 @@
 &\hspace{1cm} e_2 = \frac{a_1 d_2 - a_2 d_1}{a_1 b_2 - a_2 b_1}\\
 &\hspace{1cm} f_2 = \frac{a_1 c_2 - a_2 c_1}{a_1 b_2 - a_2 b_1}\\\\
 &\text{Construct the quadratic -}\\
-&\hspace{1cm} Ax^2 + Bx + C = 0\\
+&\hspace{1cm} Ar^2 + Br + C = 0\\
 &\text{where - }\\
 &\hspace{1cm} A = f_1^2+f_2^2-1\\
 &\hspace{1cm} B = -2(f_1(e_1 - x_1) + f_2(e_2-y_1) + i \cdot r_1)\\
 &\hspace{1cm} C = (e_1 - x_1)^2 + (e_2 - y_1)^2 - r_1^2\\\\
-
+&\text{Solve the quadratic for - }\\
+&\hspace{1cm} r \in \mathbb{R}^+
 \end{align*}
 ```
