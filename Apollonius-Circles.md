@@ -1,9 +1,6 @@
 # Introduction
 Apollonius's problem is to construct circles that are tangent to three given circles in a plane.
 
-[Wikipedia](https://en.wikipedia.org/wiki/Problem_of_Apollonius)\
-[Wolfram MathWorld](https://mathworld.wolfram.com/ApolloniusProblem.html)
-
 # Derivation
 ```math
 \begin{flalign*}
