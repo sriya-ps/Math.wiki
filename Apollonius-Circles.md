@@ -23,6 +23,10 @@
 &\hspace{1cm} B = -2(f_1(e_1 - x_1) + f_2(e_2-y_1) + i \cdot r_1)\\
 &\hspace{1cm} C = (e_1 - x_1)^2 + (e_2 - y_1)^2 - r_1^2\\\\
 &\text{Solve the quadratic for - }\\
-&\hspace{1cm} r \in \mathbb{R}^+
+&\hspace{1cm} r \in \mathbb{R}^+\\\\
+&\text{Substitute for \textit{r} to obtain (\textit{x, y})}\\
+&\hspace{1cm} x = e_1 - rf_1\\
+&\hspace{1cm} y = e_2 - rf_2\\
+&\hspace{1cm} ((x, y),r) \not\in \{((x_1, y_1),r_1),((x_2,y_2),r_2),((x_3,y_3),r_3)\}\\
 \end{align*}
 ```
