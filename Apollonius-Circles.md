@@ -3,7 +3,7 @@
 &\text{Consider three circles with centers and radii -}\\
 &\hspace{1cm}(x_{1}, y_{1}), r_1 ; (x_2, y_2), r_2 \text{ and } (x_3, y_3), r_3\\\\
 &\text{Define the variables -}\\
-&\hspace{1cm} i, j, k ∈ \{1, -1\}\\\\
+&\hspace{1cm} i, j, k \in \{1, -1\}\\\\
 &\hspace{1cm} a_1 = 2(x_1 - x_2)\\
 &\hspace{1cm} b_1 = 2(y_1 - y_2)\\
 &\hspace{1cm} c_1 = 2(i \cdot r_1 - j \cdot r_2)\\
@@ -12,5 +12,16 @@
 &\hspace{1cm} b_2 = 2(y_1 - y_3)\\
 &\hspace{1cm} c_2 = 2(i \cdot r_1 - k \cdot r_3)\\
 &\hspace{1cm} d_2 = (x_1^2 + y_1^2 - r_1^2) - (x_3^2 + y_3^2 - r_3^2)\\\\
+&\hspace{1cm} e_1 = \frac{d_1 b_2 - d_2 b_1}{a_1 b_2 - a_2 b_1}\\
+&\hspace{1cm} f_1 = \frac{c_1 b_2 - c_2 b_1}{a_1 b_2 - a_2 b_1}\\
+&\hspace{1cm} e_2 = \frac{a_1 d_2 - a_2 d_1}{a_1 b_2 - a_2 b_1}\\
+&\hspace{1cm} f_2 = \frac{a_1 c_2 - a_2 c_1}{a_1 b_2 - a_2 b_1}\\\\
+&\text{Construct the quadratic -}\\
+&\hspace{1cm} Ax^2 + Bx + C = 0\\
+&\text{where - }\\
+&\hspace{1cm} A = f_1^2+f_2^2-1\\
+&\hspace{1cm} B = -2(f_1(e_1 - x_1) + f_2(e_2-y_1) + i \cdot r_1)\\
+&\hspace{1cm} C = (e_1 - x_1)^2 + (e_2 - y_1)^2 - r_1^2\\\\
+
 \end{align*}
 ```
