@@ -14,11 +14,11 @@ Apollonius's problem is to construct circles that are tangent to three given cir
 &\hspace{1cm} i, j, k \in \{1, -1\}\\\\
 &\hspace{1cm} a_1 = 2(x_1 - x_2)\\
 &\hspace{1cm} b_1 = 2(y_1 - y_2)\\
-&\hspace{1cm} c_1 = 2(i \cdot r_1 - j \cdot r_2)\\
+&\hspace{1cm} c_1 = 2(\textbf{i} \cdot r_1 - \textbf{j} \cdot r_2)\\
 &\hspace{1cm} d_1 = (x_1^2 + y_1^2 - r_1^2) - (x_2^2 + y_2^2 - r_2^2)\\\\
 &\hspace{1cm} a_2 = 2(x_1 - x_3)\\
 &\hspace{1cm} b_2 = 2(y_1 - y_3)\\
-&\hspace{1cm} c_2 = 2(i \cdot r_1 - k \cdot r_3)\\
+&\hspace{1cm} c_2 = 2(\textbf{i} \cdot r_1 - \textbf{k} \cdot r_3)\\
 &\hspace{1cm} d_2 = (x_1^2 + y_1^2 - r_1^2) - (x_3^2 + y_3^2 - r_3^2)\\\\
 &\hspace{1cm} e_1 = \frac{d_1 b_2 - d_2 b_1}{a_1 b_2 - a_2 b_1}\\
 &\hspace{1cm} f_1 = \frac{c_1 b_2 - c_2 b_1}{a_1 b_2 - a_2 b_1}\\
@@ -28,7 +28,7 @@ Apollonius's problem is to construct circles that are tangent to three given cir
 &\hspace{1cm} Ar^2 + Br + C = 0\\
 &\text{where - }\\
 &\hspace{1cm} A = f_1^2+f_2^2-1\\
-&\hspace{1cm} B = -2(f_1(e_1 - x_1) + f_2(e_2-y_1) + i \cdot r_1)\\
+&\hspace{1cm} B = -2(f_1(e_1 - x_1) + f_2(e_2-y_1) + \textbf{i} \cdot r_1)\\
 &\hspace{1cm} C = (e_1 - x_1)^2 + (e_2 - y_1)^2 - r_1^2\\\\
 &\text{Solve the quadratic for - }\\
 &\hspace{1cm} r \in \mathbb{R}^+\\\\
