@@ -5,7 +5,6 @@ Apollonius's problem is to construct circles that are tangent to three given cir
 [Wolfram MathWorld](https://mathworld.wolfram.com/ApolloniusProblem.html)
 
 # Derivation
-
 ```math
 \begin{flalign*}
 &\text{Consider three circles with centers and radii -}\\
@@ -38,3 +37,5 @@ Apollonius's problem is to construct circles that are tangent to three given cir
 &\hspace{1cm} ((x, y),r) \not\in \{((x_1, y_1),r_1),((x_2,y_2),r_2),((x_3,y_3),r_3)\}\\
 \end{flalign*}
 ```
+
+#Usage
