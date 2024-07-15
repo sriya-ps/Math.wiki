@@ -4,7 +4,7 @@ Apollonius's problem is to construct circles that are tangent to three given cir
 # Derivation
 ```math
 \begin{flalign*}
-&\text{Consider three circles with centers and radii -}\\
+&\text{Consider three circles with centers and radii -}&\\
 &\hspace{1cm}\textbf{C} = \{((x_1, y_1),r_1),((x_2,y_2),r_2),((x_3,y_3),r_3)\}\\\\
 &\text{Define the variables -}\\
 &\hspace{1cm} i, j, k \in \{1, -1\}\\\\
