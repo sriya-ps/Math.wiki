@@ -55,3 +55,7 @@ Refer to files named 0 to 8 for examples of input data.
                 0                     0.5         3.5    -1   -1   -1
 ```
 <img src="https://github.com/sriya-ps/Math/blob/main/Apollonius%20Circles/Sample%20Output.jpg" width=400>
+
+# Reference
+[Wikipedia](https://en.wikipedia.org/wiki/Problem_of_Apollonius)\
+[Wolfram MathWorld](https://mathworld.wolfram.com/ApolloniusProblem.html)
