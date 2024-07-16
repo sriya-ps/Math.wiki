@@ -13,6 +13,8 @@ these people bring together their respective shares (tokens) of the secret. The 
 &\text{We take 4-1=3 random numbers (2,3,1)}\\
 &\text{Construct the expression - }\\
 &\hspace{1cm} f(x) = 57 + 2x + 3x^2 + x^3\\\\
+&\text{Generate tokens (shares) for the 8 people (1-8)}\\
+
 \end{flalign*}
 ```
 
