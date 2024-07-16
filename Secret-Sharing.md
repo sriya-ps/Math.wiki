@@ -38,6 +38,8 @@ these people bring together their respective shares (tokens) of the secret. The 
 &\text{which we need to find from the given points.}\\
 &\text{The following equations show how to compute them -}\\
 &\hspace{1cm} l_i = \frac{x - x_0}{x_i - x_0}\times ... \frac{x - x_{i-1}}{x_i - x_{i-1}}\times \frac{x - x_{i+1}}{x_i - x_{i+1}}\times ... \frac{x - x_{q-1}}{x_i - x_{q-1}}\\
+&l_0 \text{ will be for person 2.}\\
+&\hspace{1cm} l_0 = \frac{(x-3)(x-6)(x-5)}{(2-3)(2-6)(2-5)} = \frac{(x-3)(x-6)(x-5)}{-12}\\
 \end{flalign*}
 ```
 
