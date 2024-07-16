@@ -2,13 +2,19 @@
 Secret sharing refers to a cryptographic method in which a secret is split between a group of people and the secret can be reconstructed only when
 these people bring together their respective shares (tokens) of the secret. The individual shares (token) are of no use on their own. The secret is opened only when specific conditions are fulfilled.
 
-# Token Generator
+# Example
+## Token Generator
 ```math
 \begin{flalign*}
+&\text{Let the secret code that needs to be shared be 57. This secret can be shared with 8 people and any 4 people can retrieve the secret. However, atleast 4 people will have to work together.}&\\
+&\hspace{1cm} S = 57, n = 8, q = 4\\\\
+&\text{We take 4-1=3 random numbers (2,3,1)}\\
+&\text{Construct the expression - }\\
+&\hspace{1cm} f(x) = 57 + 2x + 3x^2 + x^3\\\\
 \end{flalign*}
 ```
 
-# Secret Finder
+## Secret Finder
 ```math
 \begin{flalign*}
 \end{flalign*}
