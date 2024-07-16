@@ -37,6 +37,7 @@ these people bring together their respective shares (tokens) of the secret. The 
 &\text{and the summation of these identities give us the required function which we need to find from the given points.}\\
 &\text{which we need to find from the given points.}\\
 &\text{The following equations show how to compute them -}\\
+&\hspace{1cm} l_i = \frac{x - x_0}{x_i - x_0}\times ... \frac{x - x_(i-1)}{x_i - x_(i-1)}\times \frac{x - x_(i+1)}{x_i - x_(i+1)}\times ... \frac{x - x_(q-1)}{x_i - x_(q-1)}\\
 \end{flalign*}
 ```
 
