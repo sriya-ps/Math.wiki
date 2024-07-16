@@ -5,11 +5,13 @@ these people bring together their respective shares (tokens) of the secret. The 
 # Token Generator
 ```math
 \begin{flalign*}
+\end{flalign*}
 ```
 
 # Secret Finder
 ```math
 \begin{flalign*}
+\end{flalign*}
 ```
 
 # Usage
