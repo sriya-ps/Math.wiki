@@ -29,6 +29,10 @@ these people bring together their respective shares (tokens) of the secret. The 
 ## Secret Finder
 ```math
 \begin{flalign*}
+&\text{Let persons 2,3,6,5 share the tokens}\\
+&\hspace{1cm} (2, 81) ; (3, 117) ; (6, 393) ; (5, 267)\\\\
+&\text{Construct expression for each person’s token}\\
+
 \end{flalign*}
 ```
 
