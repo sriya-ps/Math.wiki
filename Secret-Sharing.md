@@ -40,6 +40,12 @@ these people bring together their respective shares (tokens) of the secret. The 
 &\hspace{1cm} l_i = \frac{x - x_0}{x_i - x_0}\times ... \frac{x - x_{i-1}}{x_i - x_{i-1}}\times \frac{x - x_{i+1}}{x_i - x_{i+1}}\times ... \frac{x - x_{q-1}}{x_i - x_{q-1}}\\
 &l_0 \text{ will be for person 2.}\\
 &\hspace{1cm} l_0 = \frac{(x-3)(x-6)(x-5)}{(2-3)(2-6)(2-5)} = \frac{(x-3)(x-6)(x-5)}{-12}\\
+&l_1 \text{ will be for person 3.}\\
+&\hspace{1cm} l_1 = \frac{(x-2)(x-6)(x-5)}{(3-2)(3-6)(3-5)} = \frac{(x-2)(x-6)(x-5)}{6}\\
+&l_2 \text{ will be for person 6.}\\
+&\hspace{1cm} l_2 = \frac{(x-2)(x-3)(x-5)}{(6-2)(6-3)(6-5)} = \frac{(x-2)(x-3)(x-5)}{12}\\
+&l_3 \text{ will be for person 5.}\\
+&\hspace{1cm} l_3 = \frac{(x-2)(x-3)(x-6)}{(5-2)(5-3)(5-6)} = \frac{(x-2)(x-3)(x-6)}{-6}\\
 \end{flalign*}
 ```
 
