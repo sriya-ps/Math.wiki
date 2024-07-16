@@ -46,6 +46,8 @@ these people bring together their respective shares (tokens) of the secret. The 
 &\hspace{1cm} l_2 = \frac{(x-2)(x-3)(x-5)}{(6-2)(6-3)(6-5)} = \frac{(x-2)(x-3)(x-5)}{12}\\
 &l_3 \text{ will be for person 5.}\\
 &\hspace{1cm} l_3 = \frac{(x-2)(x-3)(x-6)}{(5-2)(5-3)(5-6)} = \frac{(x-2)(x-3)(x-6)}{-6}\\
+&\text{Reconstruct the generating polynomial.}\\
+&\hspace{1cm} \mathlarger {g(x) = \Sigma^{q-1}_{i=0} l_i y_i}\\
 \end{flalign*}
 ```
 
