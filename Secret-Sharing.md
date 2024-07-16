@@ -22,6 +22,7 @@ these people bring together their respective shares (tokens) of the secret. The 
 &\hspace{1cm} f(6) = 393\\\\
 &\hspace{1cm} f(7) = 561\\\\
 &\hspace{1cm} f(8) = 777\\\\
+&\text{Share the above tokens with the respective people (1-8).}\\
 \end{flalign*}
 ```
 
