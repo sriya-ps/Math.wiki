@@ -33,7 +33,7 @@ these people bring together their respective shares (tokens) of the secret. The 
 &\hspace{1cm} (2, 81) ; (3, 117) ; (6, 393) ; (5, 267) ... (x_i, y_i)\\
 &\text{where } x_i \text{ refers to the person and } y_i \text{ refers to the person's token.}\\\\
 &\text{In order to reconstruct the original polynomial, the Lagrange basis polynomials are used.}\\
-&\hspace{1cm} l_i = \frac{x - x_0}{x_i - x_0}\times ... \frac{x - x_{i-1}}{x_i - x_{i-1}}\times \frac{x - x_{i+1}}{x_i - x_{i+1}}\times ... \frac{x - x_{q-1}}{x_i - x_{q-1}}\\
+&\hspace{1cm} l_i = \frac{x - x_0}{x_i - x_0}\times ... \times\frac{x - x_{i-1}}{x_i - x_{i-1}}\times \frac{x - x_{i+1}}{x_i - x_{i+1}}\times ... \times\frac{x - x_{q-1}}{x_i - x_{q-1}}\\
 &l_0 \text{ will be for person 2.}\\
 &\hspace{1cm} l_0(x) = \frac{(x-3)(x-6)(x-5)}{(2-3)(2-6)(2-5)} = \frac{(x-3)(x-6)(x-5)}{-12}\\
 &l_1 \text{ will be for person 3.}\\
