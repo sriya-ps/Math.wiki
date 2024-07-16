@@ -47,7 +47,12 @@ these people bring together their respective shares (tokens) of the secret. The 
 &l_3 \text{ will be for person 5.}\\
 &\hspace{1cm} l_3 = \frac{(x-2)(x-3)(x-6)}{(5-2)(5-3)(5-6)} = \frac{(x-2)(x-3)(x-6)}{-6}\\
 &\text{Reconstruct the generating polynomial.}\\
-&\hspace{1cm} \mathlarger {g(x) = \Sigma^{q-1}_{i=0} l_i y_i}\\
+&\hspace{1cm} g(x) = \Sigma^{q-1}_{i=0} l_i y_i\\
+&(y_i \text{ is the corresponding token.)}\\
+&\hspace{1cm} g(x) = \frac{(x-3)(x-6)(x-5)}{-12}\times 81 + \frac{(x-2)(x-6)(x-5)}{6}\times 117 + \frac{(x-2)(x-3)(x-5)}{12}\times 393 + \frac{(x-2)(x-3)(x-6)}{-6}\times 267\\
+&\text{Retrieve the secret by substituting x = 0 in g(x).}\\
+&\text{By computation, g(x) = 57.}\\
+&\text{Hence, we find our secret 57 through this algorithm.}\\
 \end{flalign*}
 ```
 
