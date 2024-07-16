@@ -6,7 +6,9 @@ these people bring together their respective shares (tokens) of the secret. The 
 ## Token Generator
 ```math
 \begin{flalign*}
-&\text{Let the secret code that needs to be shared be 57. This secret can be shared with 8 people and any 4 people can retrieve the secret. However, atleast 4 people will have to work together.}&\\
+&\text{Let the secret code that needs to be shared be 57.}&\\
+&\text{This secret can be shared with 8 people and any 4 people can retrieve the secret.}\\
+&\text{However, atleast 4 people will have to work together.}\\
 &\hspace{1cm} S = 57, n = 8, q = 4\\\\
 &\text{We take 4-1=3 random numbers (2,3,1)}\\
 &\text{Construct the expression - }\\
