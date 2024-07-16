@@ -35,15 +35,15 @@ these people bring together their respective shares (tokens) of the secret. The 
 &\text{In order to reconstruct the original polynomial, the Lagrange basis polynomials are used.}\\
 &\hspace{1cm} l_i = \frac{x - x_0}{x_i - x_0}\times ... \frac{x - x_{i-1}}{x_i - x_{i-1}}\times \frac{x - x_{i+1}}{x_i - x_{i+1}}\times ... \frac{x - x_{q-1}}{x_i - x_{q-1}}\\
 &l_0 \text{ will be for person 2.}\\
-&\hspace{1cm} l_0 = \frac{(x-3)(x-6)(x-5)}{(2-3)(2-6)(2-5)} = \frac{(x-3)(x-6)(x-5)}{-12}\\
+&\hspace{1cm} l_0(x) = \frac{(x-3)(x-6)(x-5)}{(2-3)(2-6)(2-5)} = \frac{(x-3)(x-6)(x-5)}{-12}\\
 &l_1 \text{ will be for person 3.}\\
-&\hspace{1cm} l_1 = \frac{(x-2)(x-6)(x-5)}{(3-2)(3-6)(3-5)} = \frac{(x-2)(x-6)(x-5)}{6}\\
+&\hspace{1cm} l_1(x) = \frac{(x-2)(x-6)(x-5)}{(3-2)(3-6)(3-5)} = \frac{(x-2)(x-6)(x-5)}{6}\\
 &l_2 \text{ will be for person 6.}\\
-&\hspace{1cm} l_2 = \frac{(x-2)(x-3)(x-5)}{(6-2)(6-3)(6-5)} = \frac{(x-2)(x-3)(x-5)}{12}\\
+&\hspace{1cm} l_2(x) = \frac{(x-2)(x-3)(x-5)}{(6-2)(6-3)(6-5)} = \frac{(x-2)(x-3)(x-5)}{12}\\
 &l_3 \text{ will be for person 5.}\\
-&\hspace{1cm} l_3 = \frac{(x-2)(x-3)(x-6)}{(5-2)(5-3)(5-6)} = \frac{(x-2)(x-3)(x-6)}{-6}\\\\
-&\text{Reconstruct the generating polynomial.}\\
-&\hspace{1cm} g(x) = \Sigma^{q-1}_{i=0} l_i y_i\\
+&\hspace{1cm} l_3(x) = \frac{(x-2)(x-3)(x-6)}{(5-2)(5-3)(5-6)} = \frac{(x-2)(x-3)(x-6)}{-6}\\\\
+&\text{Reconstruct the generating polynomial -}\\
+&\hspace{1cm} g(x) = \Sigma^{q-1}_{i=0} l_i(x) \cdot y_i\\
 &\hspace{1cm} g(x) = \frac{(x-3)(x-6)(x-5)}{-12}\times 81 + \frac{(x-2)(x-6)(x-5)}{6}\times 117 + \frac{(x-2)(x-3)(x-5)}{12}\times 393 + \frac{(x-2)(x-3)(x-6)}{-6}\times 267\\\\
 &\text{Retrieve the secret by substituting x = 0 in g(x).}\\
 &\text{By computation, g(0) = 57.}\\
