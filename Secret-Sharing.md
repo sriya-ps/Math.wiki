@@ -14,7 +14,14 @@ these people bring together their respective shares (tokens) of the secret. The 
 &\text{Construct the expression - }\\
 &\hspace{1cm} f(x) = 57 + 2x + 3x^2 + x^3\\\\
 &\text{Generate tokens (shares) for the 8 people (1-8)}\\
-
+&\hspace{1cm} f(1) = 57 + 2(1) + 3(1)^2 + (1)^3 = 63\\\\
+&\hspace{1cm} f(1) = 57 + 2(2) + 3(2)^2 + (2)^3 = 81\\\\
+&\hspace{1cm} f(3) = 117\\\\
+&\hspace{1cm} f(4) = 117\\\\
+&\hspace{1cm} f(5) = 267\\\\
+&\hspace{1cm} f(6) = 393\\\\
+&\hspace{1cm} f(7) = 561\\\\
+&\hspace{1cm} f(8) = 777\\\\
 \end{flalign*}
 ```
 
