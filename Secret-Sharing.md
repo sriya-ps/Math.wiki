@@ -11,9 +11,9 @@ these people bring together their respective shares (tokens) of the secret. The 
 &\text{However, atleast 4 people will have to work together.}\\
 &\hspace{1cm} S = 57, n = 8, q = 4\\\\
 &\text{We take 4 - 1 = 3 random numbers (2, 3, 1)}\\\\
-&\text{Construct the expression - }\\
+&\text{Construct the expression -}\\
 &\hspace{1cm} f(x) = 57 + 2x + 3x^2 + x^3\\\\
-&\text{Generate tokens (shares) for the 8 people (1 - 8)}\\
+&\text{Generate tokens (shares) for the 8 people (1 - 8) -}\\
 &\hspace{1cm} f(1) = 57 + 2(1) + 3(1)^2 + (1)^3 = 63\\
 &\hspace{1cm} f(2) = 57 + 2(2) + 3(2)^2 + (2)^3 = 81\\
 &\hspace{1cm} f(3) = 117\\
@@ -29,7 +29,7 @@ these people bring together their respective shares (tokens) of the secret. The 
 ## Secret Finder
 ```math
 \begin{flalign*}
-&\text{Let persons 2, 3, 6, 5 share the tokens}&\\
+&\text{Let persons 2, 3, 6, 5 share the tokens -}&\\
 &\hspace{1cm} (2, 81) ; (3, 117) ; (6, 393) ; (5, 267) ... (x_i, y_i)\\
 &\text{where } x_i \text{ refers to the person and } y_i \text{ refers to the person's token.}\\\\
 &\text{In order to reconstruct the original polynomial, the Lagrange basis polynomials are used.}\\
