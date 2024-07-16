@@ -32,7 +32,11 @@ these people bring together their respective shares (tokens) of the secret. The 
 &\text{Let persons 2,3,6,5 share the tokens}&\\
 &\hspace{1cm} (2, 81) ; (3, 117) ; (6, 393) ; (5, 267)\\\\
 &\text{Construct expression for each person’s token}\\
-
+&\text{In order to reconstruct the given polynomial back, the Lagrange basis Polynomial is used.}\\
+&\text{The main concept behind the Lagrange polynomial is to form the Lagrange’s identities first}\\
+&\text{and the summation of these identities give us the required function which we need to find from the given points.}\\
+&\text{which we need to find from the given points.}\\
+&\text{The following equations show how to compute them -}\\
 \end{flalign*}
 ```
 
