@@ -36,6 +36,7 @@ Apollonius's problem is to construct circles that are tangent to three given cir
 ```
 
 # Usage
+Pre-requisite - matplotlib
 ```console
 python "Apollonius Circles.py"
 ```
