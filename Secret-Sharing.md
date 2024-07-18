@@ -52,7 +52,17 @@ these people bring together their respective shares (tokens) of the secret. The 
 ```
 
 # Usage
+Pre-requisite - PyQt6
+```console
+python "GUI.py"
+```
+Note - 
+* "Secret Finder - GUI.py" and "Token Generator - GUI.py" are split GUI-based implementations. 
+* "Secret Finder.py" and "Token Generator.py" are CUI-based implementations.
 
 # Output
+<img src="https://github.com/sriya-ps/Math/blob/main/Secret%20Sharing/Output%20-%201.jpg" width = 300><br>
+<img src="https://github.com/sriya-ps/Math/blob/main/Secret%20Sharing/Output%20-%202.jpg" width = 600><br>
+<img src="https://github.com/sriya-ps/Math/blob/main/Secret%20Sharing/Output%20-%203.jpg" width = 600>
 
 # Reference
