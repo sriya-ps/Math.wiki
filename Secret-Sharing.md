@@ -61,8 +61,10 @@ Note -
 * "Secret Finder.py" and "Token Generator.py" are CUI-based implementations.
 
 # Output
-<img src="https://github.com/sriya-ps/Math/blob/main/Secret%20Sharing/Output%20-%201.jpg" width = 300><br>
-<img src="https://github.com/sriya-ps/Math/blob/main/Secret%20Sharing/Output%20-%202.jpg" width = 600><br>
+<img src="https://github.com/sriya-ps/Math/blob/main/Secret%20Sharing/Output%20-%201.jpg" width = 300>\
+<img src="https://github.com/sriya-ps/Math/blob/main/Secret%20Sharing/Output%20-%202.jpg" width = 600>\
 <img src="https://github.com/sriya-ps/Math/blob/main/Secret%20Sharing/Output%20-%203.jpg" width = 600>
 
 # Reference
+[Wikipedia - Secret Sharing](https://en.wikipedia.org/wiki/Secret_sharing)\
+[Wikipedia - Shamir's Secret Sharing](https://en.wikipedia.org/wiki/Shamir%27s_secret_sharing)
