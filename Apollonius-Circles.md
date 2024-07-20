@@ -1,5 +1,5 @@
 # Introduction
-Apollonius's problem is to construct circles that are tangent to three given circles in a plane.
+Apollonius' problem is to construct circles that are tangent to three given circles in a plane.
 
 # Derivation
 ```math
