@@ -14,6 +14,9 @@ To find the angle of projection for which the maximum area swept by a projectile
 &\text{For area to be maximized, } sin^3\theta cos\theta \text{ needs to be maximized}\\
 &\hspace{1cm} \frac{d}{d \theta} (sin^3\theta cos\theta) = 3sin^2\theta cos^2\theta - sin^4\theta = 0 \implies \theta = 60\degree \hspace{1cm}(\theta \neq 0\degree)\\\\
 &\hspace{1cm} \frac{d^2}{d \theta^2} (sin^3\theta cos\theta) = 6sin\theta cos^3\theta - 10sin^3\theta cos\theta = \frac{-3\sqrt{3}}{2}< 0 \hspace{5mm} (at \, \theta = 60\degree)\\
-&\text{Therefore, } \theta = 60\degree \text{ and the maximum area is } \frac{\sqrt{3}}{8} \frac{u^4}{g^2}\\
+&\text{Therefore, } \theta = 60\degree \text{ and the maximum area is } \frac{\sqrt{3}}{8} \frac{u^4}{g^2}\\\\
+&\text{Alternatively -}&\\
+&\hspace{1cm} A(u,\theta,g) = \int_{0}^{\frac{u^2sin2\theta}{g}} \bigg( xtan\theta - \frac{gx^2}{2u^2cos^2\theta} \bigg) \mathop{dx}\\
+&\hspace{1cm} \frac{\partial}{\partial\theta} A(u,\theta,g) = 0\\
 \end{flalign*}
 ```
