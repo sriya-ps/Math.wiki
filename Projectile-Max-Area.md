@@ -1,5 +1,5 @@
 # Introduction
-To find the angle of projection for which the maximum area swept by an object with respect to the horizontal is maximum.
+To find the angle of projection for which the maximum area swept by a projectile in a uniform vertical gravitational field with respect to the horizontal is maximum.
 
 # Derivation
 ```math
