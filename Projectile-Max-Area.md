@@ -19,3 +19,12 @@ To find the angle of projection for which the maximum area swept by a projectile
 &\hspace{1cm} A(u,\theta,g) = \int_{0}^{\frac{u^2sin2\theta}{g}} \bigg( xtan\theta - \frac{gx^2}{2u^2cos^2\theta} \bigg) \mathop{dx} = \frac{2u^4}{3g^2} \cdot sin^3\theta cos\theta\\
 \end{flalign*}
 ```
+
+# Usage
+Pre-requisites - matplotlib, numpy, sympy
+```console
+python "Projectile.py"
+```
+
+# Output
+<img src = "https://github.com/sriya-ps/Math/blob/main/Projectile%20Max%20Area/Output.jpg">
