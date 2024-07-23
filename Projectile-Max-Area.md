@@ -27,4 +27,4 @@ python "Projectile.py"
 ```
 
 # Output
-<img src = "https://github.com/sriya-ps/Math/blob/main/Projectile%20Max%20Area/Output.jpg">
+<img src = "https://github.com/sriya-ps/Math/blob/main/Projectile%20Max%20Area/Output.jpg" width=400>
