@@ -23,7 +23,7 @@ To find the angle of projection for which the maximum area swept by a projectile
 &\text{We know that, in this particular case - }&\\
 &\hspace{1cm} g(\theta) = 0; \, h(\theta)=\frac{u^2sin2\theta}{g}; \, y(\theta, x)=xtan\theta - \frac{gx^2}{2u^2}sec^2\theta; \, y(\theta, h(\theta)) = 0\\
 &\text{So, the derivative reduces to - }&\\
-&\hspace{1cm} \frac{d}{d \theta} A(\theta) = \frac{2u^4}{3g^2}sin^2\theta(3cos^2\theta-sin^2\theta)\\
+&\hspace{1cm} \frac{d}{d \theta} A(\theta) = \frac{2u^4}{3g^2}(3sin^2\theta cos^2\theta - sin^4\theta)\\
 \end{flalign*}
 ```
 
