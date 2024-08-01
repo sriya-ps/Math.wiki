@@ -16,14 +16,14 @@ To find the angle of projection for which the maximum area swept by a projectile
 &\hspace{1cm} \frac{d^2}{d \theta^2} (sin^3\theta cos\theta) = 6sin\theta cos^3\theta - 10sin^3\theta cos\theta = \frac{-3\sqrt{3}}{2}< 0 \hspace{5mm} (at \, \theta = 60\degree)\\
 &\text{Therefore, } \theta = 60\degree \text{ and the maximum area is } \frac{\sqrt{3}}{8} \frac{u^4}{g^2}\\\\
 &\text{Alternatively -}&\\
-&\hspace{1cm} A(\theta) = \int_{0}^{\frac{u^2sin2\theta}{g}} \bigg( xtan\theta - \frac{gx^2}{2u^2cos^2\theta} \bigg) \mathop{dx} = \frac{2u^4}{3g^2} \cdot sin^3\theta cos\theta\\\\
+&\hspace{1cm} A(\theta) = \int_{0}^{\frac{u^2sin2\theta}{g}} \bigg( xtan\theta - \frac{gx^2}{2u^2}sec^2\theta \bigg) \mathop{dx} = \frac{2u^4}{3g^2} \cdot sin^3\theta cos\theta\\\\
 &\text{Or, more generally -}&\\
 &\hspace{1cm} A(\theta) = \int_{g(\theta)}^{h(\theta)} y(\theta, x) \mathop{dx}\\
 &\hspace{1cm} \frac{d}{d \theta} A(\theta) = y(\theta, h(\theta))\frac{d}{d \theta}h(\theta) - y(\theta, g(\theta))\frac{d}{d \theta}g(\theta) + \int_{g(\theta)}^{h(\theta)}\frac{\partial}{\partial \theta}y(\theta,x) \mathop{dx}\\
 &\text{We know that, in this particular case - }&\\
-&\hspace{1cm} g(\theta) = 0; \, h(\theta)=\frac{u^2sin2\theta}{g}; \, y(\theta, x)=xtan\theta - \frac{gx^2}{2u^2cos^2\theta}; \, y(\theta, h(\theta)) = 0\\
+&\hspace{1cm} g(\theta) = 0; \, h(\theta)=\frac{u^2sin2\theta}{g}; \, y(\theta, x)=xtan\theta - \frac{gx^2}{2u^2}sec^2\theta; \, y(\theta, h(\theta)) = 0\\
 &\text{So, the derivative reduces to - }&\\
-&\hspace{1cm} \frac{d}{d \theta} A(\theta) = \int_{g(\theta)}^{h(\theta)}\frac{\partial}{\partial \theta}y(\theta,x) \mathop{dx}\\
+&\hspace{1cm} \frac{d}{d \theta} A(\theta) = \frac{2u^4}{3g^2}sin^2\theta(3cos^2\theta-sin^2\theta)\\
 \end{flalign*}
 ```
 
