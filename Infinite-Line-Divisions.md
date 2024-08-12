@@ -33,4 +33,4 @@ python "Divisions.py"
 <img src="https://github.com/sriya-ps/Math/blob/main/Infinite%20Line%20Divisions/Output.jpg" width=600>
 
 # Reference
-[Wikipedia](https://mathworld.wolfram.com/BinetForms.html)
+[Wolfram MathWorld](https://mathworld.wolfram.com/BinetForms.html)
