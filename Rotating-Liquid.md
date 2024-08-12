@@ -17,6 +17,10 @@ This is an attempt to visualize the parabolic surface of a liquid in a cylindric
 &\hspace{1cm}z_0 = h_0 - \frac{r_o^2 \omega^2}{4g}\\
 &\text{Equation of surface -}\\
 &\hspace{1cm}z = h_0+\frac{\omega ^2}{2g} \bigg(r^2 - \frac{r_0^2}{2}\bigg)\\
+&\text{Points to ponder -}\\
+&\hspace{1cm}r = \frac{r_0}{\sqrt 2}, z=h_0\\
+&\hspace{1cm}\omega > \frac{2 \sqrt{gh_0}}{r_0}, z_0 < 0\\
+
 \end{flalign*}
 ```
 
