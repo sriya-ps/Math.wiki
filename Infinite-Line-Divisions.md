@@ -19,5 +19,6 @@ To find the converging point of division between two points on the real line, th
 &\text{Therefore -}\\
 &\hspace{1cm}\lim_{k \to \infty} x_k = \lim_{k \to \infty} c+d\cdot\beta^k = c, \ (|\beta|<1)\\
 &\hspace{1cm}\lim_{k \to \infty} x_k = \frac{(m+n)b+na}{(m+n)+n}\\
+&\text{The final point divides } a \text{ and } b \text{ in the ratio } (m+n):n\\
 \end{flalign*}
 ```
