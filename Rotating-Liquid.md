@@ -14,6 +14,9 @@ This is an attempt to visualize the parabolic surface of a liquid in a cylindric
 &\hspace{1cm}z = z_0+\frac{r^2\omega ^2}{2g}\\
 &\text{The height of the liquid at the axis is computed by equating the volumes -}&\\
 &\hspace{1cm}\pi r_0^2 h_0 = \int_{0}^{2 \pi} \int_{0}^{r_0} \int_{0}^{z_0+\frac{r^2\omega ^2}{2g}}r dz dr d\theta = \pi r_o^2 \bigg(z_0+\frac{r_o^2 \omega^2}{4g}\bigg)\\
+&\hspace{1cm}z_0 = h_0 - \frac{r_o^2 \omega^2}{4g}\\
+&\text{Equation of surface -}\\
+&\hspace{1cm}z = h_0+\frac{\omega ^2}{2g} \bigg(r^2 - \frac{r_0^2}{2}\bigg)\\
 \end{flalign*}
 ```
 
