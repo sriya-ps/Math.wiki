@@ -22,3 +22,9 @@ To find the converging point of division between two points on the real line, th
 &\text{The final point } x_{\infty} \text{ divides } a \text{ and } b \text{ in the ratio } (m+n):n\\
 \end{flalign*}
 ```
+
+# Usage
+Pre-requisite - matplotlib, scipy, numpy
+```console
+python "Divisions.py"
+```
