@@ -9,7 +9,7 @@ To find the converging point of division between two points on the real line, th
 &\hspace{1cm}x_{k+2}=\frac{mx_{k+1}+nx_{k}}{m+n}, x_1=a, x_2=b, k \in \mathbb{N}\\
 &\text{We need to find } \lim_{k \to \infty} x_k\\
 &\text{We use Binet's method to obtain } x_{k} \ \text{by constructing the function -}\\
-&\hspace{1cm}y^2-\frac{m}{m+n}y-\frac{n}{n+m}=0\\
+&\hspace{1cm}y^2-\frac{m}{m+n}y-\frac{n}{n+m}\\
 &\text{The roots of the function are -}\\
 &\hspace{1cm}\alpha=1, \beta=\frac{-n}{m+n}\\
 &\text{The sequence of division points can be written as -}\\
