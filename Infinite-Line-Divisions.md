@@ -30,7 +30,7 @@ python "Divisions.py"
 ```
 
 # Output
-<img src="https://github.com/sriya-ps/Math/blob/main/Infinite%20Line%20Divisions/Output.jpg" width=400>
+<img src="https://github.com/sriya-ps/Math/blob/main/Infinite%20Line%20Divisions/Output.jpg" width=600>
 
 # Reference
 [Wikipedia](https://mathworld.wolfram.com/BinetForms.html)
