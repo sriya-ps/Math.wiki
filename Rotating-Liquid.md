@@ -5,7 +5,7 @@ This is an attempt to visualize the parabolic surface of a liquid in a cylindric
 ```math
 \begin{flalign*}
 &\text{Let the radius of the cylindrical container be } r_0 \text{, the height of the liquid initially be } h_0  \text { and the gravitational field be } -g\hat{z}. &\\
-&\text{Further, let the cylinder be rotated at a uniform angular velocity } \omega\hat{z} \text { about an axis passing through the centre of the cylinder and normal to its plane surface.}\\
+&\text{Further, let the cylinder be rotated at a uniform angular velocity } \omega\hat{z}, \text{ about an axis passing through the centre of the cylinder.}\\
 &\text{At an infinitesimal volume on the surface of the rotating liquid - }\\
 &\hspace{1cm}\Delta\vec{F}=\Delta F_r \cdot \hat{r} + \Delta F_z \cdot \hat{z}\\
 &\hspace{1cm}\Delta F_r=\Delta mr\omega ^2, \Delta F_z=-\Delta mg\\
