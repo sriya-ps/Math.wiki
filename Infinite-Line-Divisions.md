@@ -1,0 +1,14 @@
+# Introduction
+To find the converging point of division between two points on the real line, that are successively divided ad infinitum in the same ratio.
+
+# Derivation
+```math
+\begin{flalign*}
+&\text{Consider the two points on the real line } x_1=(a) \ and \ x_2=(b),\ a < b.&\\
+&\text{We successively divide the line joining the two points in the ratio } m:n \text{ ad infinitum.}\\
+&\hspace{1cm}x_{k+2}=\frac{mx_{k+1}+nx_{k}}{m+n}, x_1=a, x_2=b\\
+&\text{We need to find } \lim_{k \to \infty} x_k\\
+&\text{We use Binet's method to obtain } x_{k} \ \text{by constructing the quadratic equation -}\\
+&\hspace{1cm}y^2-\frac{m}{m+n}y-\frac{n}{n+m}=0
+\end{flalign*}
+```
