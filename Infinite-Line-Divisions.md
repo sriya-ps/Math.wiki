@@ -8,9 +8,9 @@ To find the converging point of division between two points on the real line, th
 &\text{We successively divide the line joining the two points in the ratio } m:n \ (m,n > 0) \text{ ad infinitum.}\\
 &\hspace{1cm}x_{k+2}=\frac{mx_{k+1}+nx_{k}}{m+n}, x_1=a, x_2=b, k \in \mathbb{N}\\
 &\text{We need to find } \lim_{k \to \infty} x_k\\
-&\text{We use Binet's method to obtain } x_{k} \ \text{by constructing the quadratic equation -}\\
+&\text{We use Binet's method to obtain } x_{k} \ \text{by constructing the function -}\\
 &\hspace{1cm}y^2-\frac{m}{m+n}y-\frac{n}{n+m}=0\\
-&\text{The roots of the equation are -}\\
+&\text{The roots of the function are -}\\
 &\hspace{1cm}\alpha=1, \beta=\frac{-n}{m+n}\\
 &\text{The sequence of division points can be written as -}\\
 &\hspace{1cm}x_k=c\cdot\alpha^{k-1}+d\cdot\beta^{k-1}\\
