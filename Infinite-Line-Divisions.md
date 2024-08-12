@@ -17,7 +17,7 @@ To find the converging point of division between two points on the real line, th
 &\text{Solving for c and d with initial values -}\\
 &\hspace{1cm}c=\frac{(m+n)b+na}{(m+n)+n}, d=\frac{(a-b)(m+n)}{m+2n}\\
 &\text{Therefore -}\\
-&\hspace{1cm}\lim_{k \to \infty} x_k = \lim_{k \to \infty} c+d\cdot\beta^{k-1} = c, \ (|\beta|<1)\\
+&\hspace{1cm}\lim_{k \to \infty} x_k = \lim_{k \to \infty} c+d\cdot\beta^{k-1} = c, \ (\alpha=1, |\beta|<1)\\
 &\hspace{1cm}\lim_{k \to \infty} x_k = \frac{(m+n)b+na}{(m+n)+n}\\
 &\text{The final point divides } a \text{ and } b \text{ in the ratio } (m+n):n\\
 \end{flalign*}
